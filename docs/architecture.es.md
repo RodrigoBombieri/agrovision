@@ -102,6 +102,6 @@ flowchart LR
 
 ## Caso de referencia (Etapa 0)
 
-- Lote: TODO — ubicación aproximada (departamento, localidad más cercana). Sin datos del dueño.
-- Cultivo y campaña: TODO — por ejemplo, soja 2024/25.
-- Fechas analizadas: TODO
+- Lote: departamento y localidad más cercana, por ejemplo Gualeguaychú department, near Urdinarrain.
+- Cultivo y campaña: el cultivo que creés que es y 2024/25. Si no estás seguro del cultivo, poné to be confirmed with the NDVI curve / a confirmar con la curva de NDVI.
+- Fechas analizadas: 2024-10-01 to 2025-05-31 / del 01/10/2024 al 31/05/2025.

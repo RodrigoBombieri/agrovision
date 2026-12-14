@@ -102,6 +102,6 @@ flowchart LR
 
 ## Reference case (Stage 0)
 
-- Plot: TODO — approximate location (department, nearest town). No owner data.
-- Crop and season: TODO — for example, soybean 2024/25.
-- Dates analyzed: TODO
+- Plot: TODO department and nearest town/locality, for example Gualeguaychú department, near Urdinarrain.
+- Crop and season: the crop you think it is and 2024/25. If you are not sure about the crop, write to be confirmed with the NDVI curve.
+- Dates analyzed: 2024-10-01 to 2025-05-31.
