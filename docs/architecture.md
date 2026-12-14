@@ -1,5 +1,7 @@
 # AgroVision Entre Ríos — Design Document
 
+[![en](https://img.shields.io/badge/lang-en-red.svg)](architecture.md) [![es](https://img.shields.io/badge/lang-es-yellow.svg)](architecture.es.md)
+
 > Living document: it is updated at the end of every stage.
 > Last update: Stage 0.
 
