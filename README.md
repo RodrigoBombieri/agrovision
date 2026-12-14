@@ -1,2 +1,47 @@
-# agrovision
-Crop monitoring for farm plots in Entre Ríos using satellite imagery and ML
+# AgroVision Entre Ríos
+
+Crop monitoring for farm plots in Entre Ríos, Argentina, using satellite imagery, weather data and machine learning.
+
+> 🚧 Work in progress. This project grows stage by stage as part of my AI engineering learning path.
+
+## Problem
+
+Farmers don't have a simple way to see how each plot is evolving during the season, which areas have problems, and what to expect from the harvest.
+
+## Solution (planned)
+
+A platform that analyzes the condition of farm plots using Sentinel-2 satellite imagery and weather data (and, later, drone images), and generates a plain-language report for the farmer.
+
+## Roadmap
+
+| Stage | Milestone | Status |
+|---|---|---|
+| 0 | Satellite images of a real plot, NDVI with NumPy and its evolution over a season | 🔄 In progress |
+| 1 | Model that estimates yield by department using NDVI and weather | ⬜ |
+| 2 | Vision model that flags problem areas (waterlogging, low cover, weeds) | ⬜ |
+| 3 | Report generator with structured output and no made-up numbers | ⬜ |
+| 4 | Agent that answers farmer questions using the system's tools | ⬜ |
+| 5 | Full system deployed with a public demo, evals in CI and tracing | ⬜ |
+| 6 | Input validation, least privilege, prompt injection tests, SECURITY.md | ⬜ |
+| 7 | Fine-tuning with my own drone images (if available) | ⬜ |
+
+## Tech stack
+
+- **ML and data:** Python, NumPy, pandas, PyTorch, FastAPI
+- **Backend API:** .NET
+- **Web dashboard:** Angular
+- **Infrastructure:** Docker, GitHub Actions
+
+## Data sources
+
+All data is public:
+
+- Sentinel-2 imagery: Copernicus Data Space
+- Weather: SMN (Argentina's National Weather Service) / Open-Meteo
+- Agricultural estimates: open data from Argentina's Ministry of Agriculture
+
+Images and datasets are not stored in this repository.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
