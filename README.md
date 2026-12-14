@@ -1,5 +1,7 @@
 # AgroVision Entre Ríos
 
+[![en](https://img.shields.io/badge/lang-en-red.svg)](README.md) [![es](https://img.shields.io/badge/lang-es-yellow.svg)](README.es.md)
+
 Crop monitoring for farm plots in Entre Ríos, Argentina, using satellite imagery, weather data and machine learning.
 
 > 🚧 Work in progress. This project grows stage by stage as part of my AI engineering learning path.
