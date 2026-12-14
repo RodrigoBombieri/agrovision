@@ -18,7 +18,7 @@ Una plataforma que analiza el estado de los lotes agrícolas con imágenes satel
 
 | Etapa | Avance | Estado |
 |---|---|---|
-| 0 | Imágenes satelitales de un lote real, NDVI con NumPy y su evolución en una campaña | 🔄 En curso |
+| 0 | Imágenes satelitales de un lote real, NDVI con NumPy y su evolución en una campaña | ✅ Terminada |
 | 1 | Modelo que estima el rinde por departamento con NDVI y clima | ⬜ |
 | 2 | Modelo de visión que marca zonas problemáticas (anegamiento, baja cobertura, malezas) | ⬜ |
 | 3 | Generador de informes con salida estructurada y sin números inventados | ⬜ |
@@ -26,6 +26,29 @@ Una plataforma que analiza el estado de los lotes agrícolas con imágenes satel
 | 5 | Sistema completo desplegado con demo pública, evaluaciones en CI y trazas | ⬜ |
 | 6 | Validación de entradas, permisos mínimos, pruebas de inyección de prompts, SECURITY.md | ⬜ |
 | 7 | Ajuste fino con imágenes propias de dron (si se consiguen) | ⬜ |
+
+## Resultados de la etapa 0
+
+Evolución del NDVI de un lote de referencia del departamento Gualeguaychú (Entre Ríos) durante la campaña 2024/25, calculado con imágenes Sentinel-2, sin nubes ni sombras.
+
+![NDVI medio durante la campaña 2024/25](docs/images/ndvi_2024_25.png)
+
+- **Fechas usables:** 23 de 51 (con al menos el 80 % del lote sin nubes ni sombras).
+- **NDVI máximo:** 0,84 el <FECHA DEL PICO>, coherente con el cultivo en plena cobertura.
+- Análisis completo: [`ml/notebooks/01_ndvi.ipynb`](ml/notebooks/01_ndvi.ipynb)
+
+## Cómo reproducirlo
+
+Requisitos: [uv](https://docs.astral.sh/uv/) y una cuenta gratuita de [Copernicus Data Space](https://dataspace.copernicus.eu).
+
+```bash
+git clone https://github.com/RodrigoBombieri/agrovision.git
+cd agrovision/ml
+uv sync
+uv run python src/agrovision/data/download_sentinel2.py
+```
+
+Después abrí `ml/notebooks/01_ndvi.ipynb` y corré todas las celdas.
 
 ## Tecnologías
 

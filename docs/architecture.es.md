@@ -105,3 +105,4 @@ flowchart LR
 - Lote: departamento y localidad más cercana, por ejemplo Gualeguaychú department, near Urdinarrain.
 - Cultivo y campaña: el cultivo que creés que es y 2024/25. Si no estás seguro del cultivo, poné to be confirmed with the NDVI curve / a confirmar con la curva de NDVI.
 - Fechas analizadas: 2024-10-01 to 2025-05-31 / del 01/10/2024 al 31/05/2025.
+- Resultado: 23 de 51 fechas usables (≥ 80 % despejado); NDVI medio máximo de 0,84 el 02-04-2025. El NDVI quedó entre -1 y 1 y la curva sigue el calendario esperado del cultivo.
